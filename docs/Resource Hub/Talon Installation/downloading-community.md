@@ -14,13 +14,11 @@ The background to this choice is that if you use Talon for any period of time, y
 
 ## Considerations
 
-### About `zip`
+### About downloading the user file set as a ZIP file 
 
-This is easier to get started with Talon as it involves only downloading a single file and using standard
-methods on your PC to extract all the files from it.
+Downloading the user file set as a ZIP file makes the process of getting started with Talon easier. You simply download a single ZIP file, and then you open it to extract all the files onto your computer.
 
-The disadvantage is longer term. Periodically on those occasions when you download the latest community user file set, you will manually need to keep track of which files you have changed
-and make sure those changes aren't lost during the update.
+The disadvantage over the long term is that it makes updating Talon more involved. To update Talon, you will need to download the latest community user file set. If you originally installed Talon from a ZIP file, you will need to manually keep track of the files you have changed to ensure that those changes are not lost during the update.
 
 :::tip
 
@@ -28,9 +26,9 @@ Make a backup of the whole Talon user directory prior to replacing it with a fre
 
 :::
 
-### About Git
+### About downloading the user file set as a Git
 
-The benefit of Git, is that it makes it easy to obtain the latest updates to community without losing any changes you've made in the meantime. This is a benefit when using Talon longer term.
+Downloading the user set as a Git allows you to update Talon with the latest community file set without losing any changes you have made to Talon. This allows for more efficient use of Talon over time.
 
 If you haven't already heard of Git, you might find that this approach makes it a little harder to get started with Talon.
 Git is a very extensive tool, but you will only need to use it in a minimal way. Even still, there will be terms that you will come across such as `repository`, `branch` and `working directory`.
